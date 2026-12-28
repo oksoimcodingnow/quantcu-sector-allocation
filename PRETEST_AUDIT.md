@@ -1,0 +1,52 @@
+# QuantCU Theme A · pre-test audit
+
+See [Final evaluation readiness](FINAL_READINESS.md) for the current blockers and manuscript status. This file preserves the earlier rubric audit. Appendix ก–ค, the COVID comparison, the training weights exhibit, Git history and verified archive checking are now in place.
+
+## Review scope
+
+The earlier checklist below is historical. The polished training draft had 16 body pages. The separate full rehearsal fit 20 body pages. The final report requires a new pagination check. Training exhibits now include annual returns, target weights, COVID results and C3 tracking error for EW and 60/40. The fresh-data gallery, synthetic reporting, mock acquisition and attempt ledger are implemented. The live adapter ends at validated inputs. The real scoring command is sealed.
+
+Before acquisition, resolve the organizer questions, document actual contributions and any required remediation, implement and freeze B3, and confirm the evaluation scope, reserve and cap. Verify provider permission, the response contract and the strict overlap policy. Prepare a separately reviewed scoring path for the authorized archive. The release needs a specific commit, signed evidence, independent review and matching pins. GitHub publication is a submission step. A local clone suffices for offline checks.
+
+## Earlier audit
+
+**HOLD.** The training analysis is reproducible on the reference inputs. The submission and the single-use evaluation are unfinished. This audit confers no permission to obtain holdout observations. The rubric gives category totals only, so no question-level marks or predicted grade are assigned.
+
+Scope covers the QuantCU final project brief pp. 1–3 and 7–8, its worked example for context, [Thai draft](paper/manuscript.md), local Git working tree, [method lock](METHODOLOGY.md), [historical audit](HISTORICAL_AUDIT.md), notebook code and reproducible training exhibits. Page numbers below are planning labels. The brief is distributed separately by the course.
+
+## 100-point rubric · brief p. 7
+
+| Points | Evidence already present | Missing evidence and next action |
+|---:|---|---|
+| 20 · Research question, thesis, data and split | Draft pp. 2–5 define one ΔSR, incentive hypothesis, failure case, nine-fund historical cohort, 60-month lagged fits and 12 full training years. | Confirm third benchmark and final calendar. Explain why this cutoff and the proposed rate-shock window matter for an equity strategy versus a bond allocation. State dividend/split treatment explicitly. Original retrieval timestamps are unknown. Identify the dated recheck separately. Retain the two issuer discrepancies. Document what was fixed before training versus recorded afterwards. |
+| 20 · Methods, library checks, timing and code defence | pp. 6–9, notebook cells 14–40, 46–48, 60 and 101 (zero-based). Covariance versus pandas and coordinate ERC versus SciPy root pass 144 windows. C3 +1M increases Sharpe 0.02467. | Print Appendix ก1 with formulas, exact functions, versions, errors, worst dates and tolerances from method_checks.csv and training_reference.json. SciPy is a general equation solver. The shrinkage algebra check is supplementary. Explain the negligible +1M change for C6 (+0.000057) as a hypothesis to check against weight changes. Verify personal authorship and ability to explain the two required hand-written methods. |
+| 15 · Risk, limits, exit, crisis | pp. 11, 14–15. Strict annual breach, 95% tails, EW calibration, monthly monitoring and delayed sale documented. C3 had no training trigger. | Include actual crisis cumulative return and drawdown versus all baselines. The rolling chart alone cannot supply those results. Confirm eligible reserve and costs. Report both paths, dates or no event, warning counts, annual breaches and incomplete exits. Training monitoring starts 2015, test monitoring starts immediately. |
+| 15 · Test versus baselines after costs | pp. 2, 10 and 13 define the decision and report the unfavorable comparison with 60/40. | Entire held-out result is intentionally pending. Fill pp. 16–20 and the opening summary only after one permitted run. Include negative findings and breaches. No benchmark may disappear because it outperforms C3. |
+| 20 · Depth, configurations, DSR, costs, Theme A | pp. 6, 10–14. Six original configurations, six cap sensitivities, 12-trial DSR with nine distinct paths, joint bootstrap and costs. C3 trails 60/40 even at zero fees. | Add the third benchmark to training first. Recompute best benchmark, fee crossings, tracking error and annual table. Print Appendix ก2 with every trial and duplicate flag. Add weight history, dated risk contributions, annual comparisons and wealth curves. Record diagnostic scenarios separately. No C3 versus C2 causal claim from one test path. |
+| 10 · Report and presentation | Thai sections 2–15, six figures, eight main tables and source files. | Add cover, student details, two-paragraph summary, final decision, limitations, stop conditions, scholarly references, appendices and working GitHub URL. Typeset in TH SarabunPSK or New 14 pt, spacing 1.0 or 1.15. Count ≤20 body pages including figures/tables, excluding cover, contents, references and appendices. Remove drafting notes, replace relative PDF links with internal references or stable sources. User-reported Q&A suggests report and repo suffice. Retain the message and prepare for questions given printed p. 1. |
+
+## Seven common tasks and Theme A cross-check
+
+1. Question and thesis covered. Counterparty identity remains hypothetical. The gain sought is improved risk allocation. No assertion of trading profits extracted from identifiable counterparties.
+2. Data and dates partial. No proof of original download date or independently timestamped pre-training lock. Do not backdate. Paper p. 4 reports the later verification. Verify completeness by a prewritten fail-closed check during the authorized acquisition only.
+3. Rolling timing covered through Dec 2021. Evaluation calendar proposed only. Use one original candidate plus required comparators under the stricter p. 2 reading. The examples on pp. 9–12 do not settle conflicting scope.
+4. The 2 × 3 design passes the numerical minimum. Trial log exists outside the manuscript appendix. Keep capped C3 as a sensitivity. The p. 3 caution explicitly advises a cap. Resolve its status with organizers before authorization. A mandatory cap requires a documented prospective amendment and common eligibility review.
+5. Two numerical comparisons pass. Library agreement alone cannot establish that the student wrote the methods. The brief contains an AI-directed authorship notice and there has been direct AI drafting and implementation help. Confirm allowed assistance and disclosure, retain a contribution log, and personally redo any disallowed work before submission.
+6. Timing, DSR and fee stress are documented. All 12 allocation designs count. DSR is sensitive to dependence and does not measure chance of beating C2. Distinguish breakeven against C1 (22.80 bp), EW (205.57 bp) and the best available baseline (behind at zero).
+7. Risk policy partly ready. Separate the 25% target cap, loss strictly above 25% per calendar year, and the inclusive 20% drawdown trigger. A delayed exit cannot guarantee annual compliance.
+
+Theme A p. 3 items 1–5 have training evidence for nine assets, two weighting rules, monthly 60-return estimation, prior information and gross two-way trading. Item 6 and additional requirements remain partial. [Annual training returns](paper/tables/A06_annual.csv) and [monthly weights](paper/tables/F08_train.csv) exist but are not the final comparative table or nine-sector plot. [Risk results](paper/tables/risk.csv) show 6.54087% annual tracking error versus 60/40 only. Print all three comparisons and identify the strongest by period. At the test low point report actual drifted weights as well as entering weights.
+
+## Repository evidence and risks
+
+- Four offline guard tests passed. Eight current LF-normalized lock hashes matched after applying audit-v1.1 over freeze-v1. Both authorization flags are false. An isolated copy using only the three reference CSVs reproduced all 135 metrics and matched 31 paper CSVs numerically. All 38 local manuscript links resolved and 50 gallery manifest entries matched. No live download was performed. These checks do not certify a PDF or holdout runner.
+- Git main had zero commits, no remote and untracked project files at audit. No publication performed. Before sharing, review saved notebook outputs and rights, exclude raw vendor files, credentials, course copies and environments. Remove or segregate optional practice cells and obsolete prompts in a documented release copy. Preserve the original hashes.
+- The root README describes training only and still calls selection open. METHODOLOGY.md locks original C3. Make the release README authoritative and link the paper build. The saved notebook contains old outputs, so cite a fresh execution log.
+- Fresh-download gap: run_training.py --download permits a different vintage, while paper/build_paper.py insists on reference bytes. A fresh grader cannot reliably regenerate figures by chaining these commands. Add a separate, explicitly labelled fresh-vintage paper build that validates bounds and records provenance and deviations, preserving strict reference replay. Never silently mix new tables with hard-coded reference captions, first-weights.md or manuscript numbers.
+- Benchmark logic and paper exports currently assume eight portfolios. Keep the frozen reference unchanged. Add a versioned training supplement with nine columns and a four-path evaluation report. No evaluation entry point or verified once-only guard exists. Include a synthetic rehearsal, an output-to-source map, a PDF build and a clean-clone test. The final command must reproduce the locked evaluation without authorizing new research runs. Agree archival replay rules with the organizer.
+
+## Decision order
+
+1. Resolve eligibility and AI use first. Confirm benchmark, cap, reserve, test scope and dates. See [protocol](EVALUATION_PROTOCOL.md).
+2. Add the chosen third comparator on training only and finish appendices, citations and the fresh-build path. Rehearse with synthetic data and get an independent review.
+3. Freeze the approved release and parameters. Require a separate explicit instruction before accessing any held-out observations. Keep the current lock closed.

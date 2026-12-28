@@ -1,0 +1,76 @@
+{
+  "authorized": false,
+  "candidate": "capped C3 (25%)",
+  "commit": "",
+  "crisis": [
+    "2022-01",
+    "2022-10"
+  ],
+  "evidence": {
+    "ai_and_authorship": "",
+    "benchmark": "",
+    "candidate_and_cap": "",
+    "diagnostics_and_replay": "",
+    "provider_permission": "",
+    "reserve": "",
+    "solo": "",
+    "student_consent": ""
+  },
+  "exit_cost_legs": 1,
+  "fees_bp": [
+    0,
+    10,
+    20
+  ],
+  "first_holding": "2022-01",
+  "last_holding": "2025-12",
+  "lookback": 60,
+  "max_sector_weight": 0.25,
+  "operator": "",
+  "release": {
+    "EVALUATION_PROTOCOL.md": "89fc5c01458b7e419f4af22c76e52194f64e21c9881964912b5eee4af80223d3",
+    "METHODOLOGY.md": "9fcf2112226f37e1518e8f62910f05d44bb8c4a9009ac453b50a65c4dcefb63c",
+    "METHODOLOGY_AMENDMENT_V2.md": "5a799a0763ab6afd3769d675e9e6329fadcca81e864c64e93945307d38e2a940",
+    "OVERLAP.md": "1bc3207b3bf327856d82f9f9653e9701c60474f697ce2fa382eae52210b60b45",
+    "evaluation_acquisition.py": "51eabf9f5704bfe54d542ac6ad2440924c2df5e44b067000cbe12958c84e96c0",
+    "evaluation_runner.py": "c9ba838cd3ca62dffc8df0237024c3ccdba46ff9ad8be21f0ec5dcd72d8ba8f7",
+    "live_provider.py": "cbbd36ba5f76c6a26c0fa645df496f73fe61d5a169234d4c96369a68024e7a8c",
+    "requirements-win312.lock": "ab56dc5b58bf169119e9c09c42060ea314a6f2fa4bf9995b115931010b2aad5b",
+    "requirements.txt": "d478a5ae90f4152e47359ac3bfcce484570e421bc7da7e7bb5feb1ee8118dd4e",
+    "training_reference.json": "f694d78b0496cc5c7b999eab1dfd56953c789c12bd384fd273dcaf95b9addc8f"
+  },
+  "request": {
+    "end_exclusive": "2026-01-01",
+    "endpoint": "/v8/finance/chart/",
+    "headers": {
+      "Accept": "application/json",
+      "User-Agent": "QuantCU-Allocation/1.0"
+    },
+    "host": "query1.finance.yahoo.com",
+    "interval": "1d",
+    "prices": "adjusted close",
+    "retries": 0,
+    "start": "2016-11-01",
+    "symbols": [
+      "XLB",
+      "XLE",
+      "XLF",
+      "XLI",
+      "XLK",
+      "XLP",
+      "XLU",
+      "XLV",
+      "XLY",
+      "SPY",
+      "AGG",
+      "^IRX"
+    ],
+    "timezone": "America/New_York",
+    "treasury": "13-week discount quote"
+  },
+  "reserve": "^IRX",
+  "reviewer": "",
+  "scope": "one private acquisition only",
+  "signed_utc": "",
+  "third_benchmark": "SPY"
+}

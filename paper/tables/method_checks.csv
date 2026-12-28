@@ -1,0 +1,6 @@
+,Windows,Max abs error,Worst month,Tolerance,Pass
+Covariance vs pandas,144,1.734723475976807e-18,2011-11,1e-12,True
+Intensity vs expansion,144,1.2212453270876722e-15,2012-02,1e-10,True
+C4 ERC vs SciPy,144,8.326672684688674e-17,2012-03,1e-09,True
+C5 ERC vs SciPy,144,7.836370441438589e-13,2011-07,1e-09,True
+C6 ERC vs SciPy,144,5.966754867969826e-13,2017-02,1e-09,True

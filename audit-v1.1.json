@@ -1,0 +1,126 @@
+{
+  "version": "1.1",
+  "parent": "freeze-v1.json",
+  "method_change": false,
+  "evaluation_authorized": false,
+  "fresh_run": [
+    {
+      "file": "data/first_window/adjusted_200411_200911.csv",
+      "source": "Yahoo Finance via yfinance",
+      "fields": "Adj Close",
+      "symbols": [
+        "XLB",
+        "XLE",
+        "XLF",
+        "XLI",
+        "XLK",
+        "XLP",
+        "XLU",
+        "XLV",
+        "XLY"
+      ],
+      "request_start": "2004-11-01",
+      "end_exclusive": "2009-12-01",
+      "first": "2004-11-01",
+      "last": "2009-11-30",
+      "rows": 1280,
+      "missing": {
+        "XLB": 0,
+        "XLE": 0,
+        "XLF": 0,
+        "XLI": 0,
+        "XLK": 0,
+        "XLP": 0,
+        "XLU": 0,
+        "XLV": 0,
+        "XLY": 0
+      },
+      "retrieved_utc": "2026-12-19T14:36:09.851963+00:00",
+      "sha256": "275b922faa1f6d83660b45e1d33979cfa96ee73906065eb0eebfaf92fa014347"
+    },
+    {
+      "file": "data/training/daily_200411_202112.csv",
+      "source": "Yahoo Finance via yfinance",
+      "fields": "ETF Adj Close, ^IRX Close",
+      "symbols": [
+        "XLB",
+        "XLE",
+        "XLF",
+        "XLI",
+        "XLK",
+        "XLP",
+        "XLU",
+        "XLV",
+        "XLY",
+        "^IRX"
+      ],
+      "request_start": "2004-11-01",
+      "end_exclusive": "2022-01-01",
+      "first": "2004-11-01",
+      "last": "2021-12-31",
+      "rows": 4323,
+      "missing": {
+        "XLB": 0,
+        "XLE": 0,
+        "XLF": 0,
+        "XLI": 0,
+        "XLK": 0,
+        "XLP": 0,
+        "XLU": 0,
+        "XLV": 0,
+        "XLY": 0,
+        "^IRX": 5
+      },
+      "retrieved_utc": "2026-12-19T14:36:15.132245+00:00",
+      "sha256": "0055f220424783c67bdca692e253983a3f672ff80f2fafe78db9be5e7e80892e"
+    },
+    {
+      "file": "data/training/spy_agg_200912_202112.csv",
+      "source": "Yahoo Finance via yfinance",
+      "fields": "Adj Close",
+      "symbols": [
+        "SPY",
+        "AGG"
+      ],
+      "request_start": "2009-12-01",
+      "end_exclusive": "2022-01-01",
+      "first": "2009-12-01",
+      "last": "2021-12-31",
+      "rows": 3043,
+      "missing": {
+        "SPY": 0,
+        "AGG": 0
+      },
+      "retrieved_utc": "2026-12-19T14:36:17.975445+00:00",
+      "sha256": "f17afaf12480dc7e435c5fee0d2576bd4bd6cdb91cdb70742cb80643096a438c"
+    }
+  ],
+  "input_comparison": {
+    "adjusted_200411_200911.csv": 0.014974271829171215,
+    "daily_200411_202112.csv": 0.017094118376359546,
+    "spy_agg_200912_202112.csv": 0.011732550266874142
+  },
+  "cached_net_sharpe": {
+    "C1": 1.0839477097973629,
+    "C2": 1.0713786186386847,
+    "C3": 1.0911204210572567,
+    "C4": 1.028899295303659,
+    "C5": 1.0472431143646228,
+    "C6": 1.0449909916839497
+  },
+  "fresh_net_sharpe": {
+    "C1": 1.0839476795784484,
+    "C2": 1.071380453026611,
+    "C3": 1.0911214207394013,
+    "C4": 1.0288992806729287,
+    "C5": 1.0472432408069063,
+    "C6": 1.04499110226891
+  },
+  "input_comparison_units": "Maximum absolute change in monthly ETF returns, bp",
+  "sha256_lf": {
+    "01_design.ipynb": "69b1ac3ec1f1bb6882fc1d3b61073cd54856e156c20da2750ee4611d739d96f6",
+    "requirements-win312.lock": "6e355d16e4eede885f0c4efd62d0205d6d7a2a9e47c380702fdf804a2e393f1b",
+    "freeze-v1.json": "d9c5e83ad0ea6e4b213209be5daf5fb326b2c9de60dd863a20bc3b04ae51e766",
+    "training_reference.json": "34ad9ebfe015e91c50386689ed11c9e7066f1001ca586ae08d2593f206b48bc6"
+  }
+}

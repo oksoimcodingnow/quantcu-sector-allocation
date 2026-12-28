@@ -1,0 +1,13 @@
+,Net SR,Role,Identical to earlier path
+C1,1.0839477097973629,Original,False
+C2,1.0713786186386847,Original,False
+C3,1.0911204210572567,Original,False
+C4,1.028899295303659,Original,False
+C5,1.0472431143646228,Original,False
+C6,1.0449909916839497,Original,False
+C1_cap25,1.083321645022249,Sensitivity,False
+C2_cap25,1.1861255094769596,Sensitivity,False
+C3_cap25,1.1983277928780258,Sensitivity,False
+C4_cap25,1.028899295303659,Sensitivity,True
+C5_cap25,1.0472431143646228,Sensitivity,True
+C6_cap25,1.0449909916839497,Sensitivity,True

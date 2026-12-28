@@ -1,0 +1,2 @@
+# Preserve exact bytes for release digests and the generated exhibit manifest.
+* -text

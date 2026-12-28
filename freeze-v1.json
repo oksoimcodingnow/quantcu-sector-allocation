@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "primary": "C3",
+  "eligible": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+  ],
+  "training_end": "2021-12",
+  "evaluation_authorized": false,
+  "sha256_lf": {
+    "METHODOLOGY.md": "9fcf2112226f37e1518e8f62910f05d44bb8c4a9009ac453b50a65c4dcefb63c",
+    "01_design.ipynb": "0160168a773d638df89a6d4bb46a7aecff474e7b826af3aeecb1780cc663fcb3",
+    "training_reference.json": "34ad9ebfe015e91c50386689ed11c9e7066f1001ca586ae08d2593f206b48bc6",
+    "requirements.txt": "7ea4f0578f3fda87ebac38970f784bedf015421d0b75fe469a48fc35c487152d",
+    "run_training.py": "754974944ea68fa9e823ec6d2ff0c75b8254caa79061026d0f4b4a919bef95ec",
+    "test_replay.py": "66d0cd2cfec689a69af8018bcc404f2569af2e0deb946d016ac3412796f625b8"
+  }
+}

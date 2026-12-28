@@ -1,0 +1,5 @@
+﻿Step,Channel,Description
+1,Estimation,Noisy pairwise|correlations
+2,Shrinkage,Pull toward the|pairwise mean
+3,Allocation,Sector weights|and turnover
+4,Outcome,"Volatility, costs|and net Sharpe"

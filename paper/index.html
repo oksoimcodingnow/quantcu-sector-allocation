@@ -1,0 +1,499 @@
+<!doctype html><html lang="th"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuantCU · ภาพและตาราง</title><style>
+body{max-width:940px;margin:auto;padding:4vw;color:#122e43;background:#f3f6f6;font:16px/1.65 Tahoma,sans-serif}
+section{background:white;margin:24px 0;padding:3%;border-top:3px solid #007469;break-inside:avoid}b,a{color:#00695f}a{margin-right:12px}
+img{width:100%}h2{margin:6px 0 16px;font-size:22px}div{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{padding:7px;text-align:right;border-bottom:1px solid #dee6e8}th{background:#e9f2f2}td:first-child,th:first-child{text-align:left}small{color:#596f83}article{margin:12px 0}
+@media print{body{background:white;font:14pt 'TH Sarabun New',Tahoma}table{font:inherit}section{padding:0}article,nav{display:none}div{overflow:visible}}
+</style><body><b>QUANTCU &nbsp; / &nbsp; THEME A &nbsp; / &nbsp; 2010–2021</b>
+<h1>สหสัมพันธ์กับการจัดพอร์ต ETF รายกลุ่ม</h1>
+<p>ชุดภาพและตารางสำหรับเขียนรายงาน · ผลช่วงฝึกเท่านั้น · พอร์ตอ้างอิง EW, 60/40 และ SPY 100% · ปิดชุดทดสอบไว้</p><nav>
+<a href="#T01">T01</a>
+<a href="#F01">F01</a>
+<a href="#T02">T02</a>
+<a href="#F02">F02</a>
+<a href="#T03">T03</a>
+<a href="#F03">F03</a>
+<a href="#T04">T04</a>
+<a href="#T05">T05</a>
+<a href="#T06">T06</a>
+<a href="#F04">F04</a>
+<a href="#F05">F05</a>
+<a href="#T07">T07</a>
+<a href="#F06">F06</a>
+<a href="#T08">T08</a>
+</nav>
+<section id="T01"><b>หน้า 2 &nbsp; / &nbsp; ตาราง 1</b><h2>เกณฑ์ตัดสินของกองทุน</h2>
+<div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>เกณฑ์</th>
+      <th>ช่วงวัด</th>
+      <th>วิธีตัดสิน</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>คัดเลือก</td>
+      <td>ฝึก 12 ปี</td>
+      <td>เลือก Sharpe สุทธิสูงสุดในกลุ่มที่ผ่านเกณฑ์รายปี</td>
+    </tr>
+    <tr>
+      <td>ผลต่าง Sharpe</td>
+      <td>การประเมินภายหลัง</td>
+      <td>C3 ลบค่าสูงสุดของพอร์ตอ้างอิงทั้งสาม ต้องมากกว่าศูนย์</td>
+    </tr>
+    <tr>
+      <td>ขาดทุนรายปี</td>
+      <td>ทุกปีปฏิทิน</td>
+      <td>ผลตอบแทนสุทธิทบต้นต้องไม่ต่ำกว่า −25% ในทุกปี</td>
+    </tr>
+  </tbody>
+</table></div>
+<p>ลงทุนเต็มจำนวน ห้ามขายชอร์ตและกู้ยืม หาก Sharpe เท่ากันให้เลือกยอดซื้อขายต่ำกว่า แล้วจึงใช้รหัสที่น้อยกว่า หากไม่มีผู้ผ่านให้รายงานว่าไม่มีตัวเลือก</p><small>ที่มา · METHODOLOGY.md</small><article><a href="tables/T01.csv">CSV</a></article></section>
+<section id="F01"><b>หน้า 3 &nbsp; / &nbsp; ภาพ 1</b><h2>การปรับสหสัมพันธ์อาจเปลี่ยนความเสี่ยงได้อย่างไร</h2>
+<img src="figures/F01.svg" alt="การปรับสหสัมพันธ์อาจเปลี่ยนความเสี่ยงได้อย่างไร">
+<p>สมมติฐานคือการลดความคลาดเคลื่อนของสหสัมพันธ์อาจลดความผันผวน หากโครงสร้างตลาดเปลี่ยน ค่าเฉลี่ยเดิมอาจให้สัญญาณผิด</p><small>ที่มา · กรอบแนวคิด</small><article><a href="tables/F01.csv">CSV</a><a href="figures/F01.pdf">PDF</a><a href="figures/F01.svg">SVG</a><a href="figures/F01.png">PNG</a></article></section>
+<section id="T02"><b>หน้า 4 &nbsp; / &nbsp; ตาราง 2</b><h2>ข้อมูลรายวันและการตรวจสอบย้อนหลัง</h2>
+<div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Set</th>
+      <th>symbols</th>
+      <th>fields</th>
+      <th>first</th>
+      <th>last</th>
+      <th>rows</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0</td>
+      <td>XLB, XLE, XLF, XLI, XLK, XLP, XLU, XLV, XLY</td>
+      <td>Adj Close</td>
+      <td>2004-11-01</td>
+      <td>2009-11-30</td>
+      <td>1280</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>XLB, XLE, XLF, XLI, XLK, XLP, XLU, XLV, XLY, ^IRX</td>
+      <td>ETF Adj Close, ^IRX Close</td>
+      <td>2004-11-01</td>
+      <td>2021-12-31</td>
+      <td>4323</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>SPY, AGG</td>
+      <td>Adj Close</td>
+      <td>2009-12-01</td>
+      <td>2021-12-31</td>
+      <td>3043</td>
+    </tr>
+  </tbody>
+</table></div>
+<p>Yahoo Finance ผ่าน yfinance สกุล USD ใช้ราคาปรับแล้วของ ETF และราคา Close ของ ^IRX ซึ่งขาด 5 วัน ใช้เฉพาะค่าล่าสุดก่อนซื้อขาย อายุไม่เกิน 7 วัน ไม่ทราบวันโหลดชุดเดิม ตรวจซ้ำ 19 ธ.ค. 2026 UTC ส่วนต่างจากรายงานกองทุน XLF ปีบัญชี 2016 เท่ากับ −37.20 bp และ XLU ปีบัญชี 2018 เท่ากับ −12.20 bp ยังอธิบายส่วนต่างไม่ได้ทั้งหมด</p><small>ที่มา · 96–99 · HISTORICAL_AUDIT.md</small><article><a href="tables/T02.csv">CSV</a></article></section>
+<section id="F02"><b>หน้า 5 &nbsp; / &nbsp; ภาพ 2</b><h2>เส้นเวลาและการซื้อขายครั้งแรก</h2>
+<img src="figures/F02.svg" alt="เส้นเวลาและการซื้อขายครั้งแรก">
+<p>ประมาณค่าจากผลตอบแทน 60 เดือนถึง พ.ย. 2009 ซื้อขายสิ้น ธ.ค. 2009 และรับผลตอบแทน ม.ค. 2010 ช่วงวิกฤตอยู่ภายในข้อมูลฝึก</p><small>ที่มา · 44–48</small><article><a href="tables/F02.csv">CSV</a><a href="figures/F02.pdf">PDF</a><a href="figures/F02.svg">SVG</a><a href="figures/F02.png">PNG</a></article></section>
+<section id="T03"><b>หน้า 6 &nbsp; / &nbsp; ตาราง 3</b><h2>หกวิธีจัดพอร์ตจากข้อมูลชุดเดียวกัน</h2>
+<div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>วิธีกำหนดน้ำหนัก</th>
+      <th>Diagonal</th>
+      <th>Sample</th>
+      <th>Constant-correlation shrinkage</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Minimum variance</td>
+      <td>C1</td>
+      <td>C2</td>
+      <td>C3</td>
+    </tr>
+    <tr>
+      <td>Equal risk contribution</td>
+      <td>C4</td>
+      <td>C5</td>
+      <td>C6</td>
+    </tr>
+  </tbody>
+</table></div>
+<p>เปรียบเทียบ C3 กับ C2 และ C6 กับ C5 เพื่อแยกผลการปรับสหสัมพันธ์ เทียบ C2 กับ C1 และ C5 กับ C4 เพื่อดูผลของการใช้สหสัมพันธ์ตัวอย่าง</p><small>ที่มา · 36, 46</small><article><a href="tables/T03.csv">CSV</a></article></section>
+<section id="F03"><b>หน้า 7 &nbsp; / &nbsp; ภาพ 3</b><h2>น้ำหนักเป้าหมายเดือนมกราคม 2010</h2>
+<img src="figures/F03.svg" alt="น้ำหนักเป้าหมายเดือนมกราคม 2010">
+<p>ตัวอย่างหน้าต่างแรกใช้ข้อมูลชุดสั้น แถบแสดงสัดส่วนเงินลงทุนในแต่ละ ETF น้ำหนัก XLP สูงแม้หลังปรับสหสัมพันธ์</p><small>ที่มา · 14–40</small><article><a href="tables/F03.csv">CSV</a><a href="figures/F03.pdf">PDF</a><a href="figures/F03.svg">SVG</a><a href="figures/F03.png">PNG</a></article></section>
+<section id="T04"><b>หน้า 8 &nbsp; / &nbsp; ตาราง 4</b><h2>จากน้ำหนักหลังราคาเปลี่ยนถึงผลสุทธิ</h2>
+<div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Month</th>
+      <th>Trade</th>
+      <th>RF quote</th>
+      <th>Q %</th>
+      <th>Fee bp</th>
+      <th>Gross %</th>
+      <th>Net %</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2010-01</td>
+      <td>2009-12-31</td>
+      <td>2009-12-30</td>
+      <td>100.0000</td>
+      <td>10.0000</td>
+      <td>-1.3687</td>
+      <td>-1.4673</td>
+    </tr>
+    <tr>
+      <td>2010-02</td>
+      <td>2010-01-29</td>
+      <td>2010-01-28</td>
+      <td>2.8291</td>
+      <td>0.2829</td>
+      <td>2.2903</td>
+      <td>2.2874</td>
+    </tr>
+  </tbody>
+</table></div>
+<p>รวมยอดซื้อและขายเทียบกับน้ำหนักที่เปลี่ยนตามราคา ค่าธรรมเนียม 10 bp ต่อมูลค่าซื้อขาย ผลสุทธิ = (1 − cQ)(1 + g) − 1 ดูน้ำหนักรายกองในภาคผนวก A04</p><small>ที่มา · 44–48, 56</small><article><a href="tables/T04.csv">CSV</a></article></section>
+<section id="T05"><b>หน้า 9 &nbsp; / &nbsp; ตาราง 5</b><h2>ความไวต่อการใช้ข้อมูลล่วงหน้า</h2>
+<div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Portfolio</th>
+      <th>Base</th>
+      <th>+1M</th>
+      <th>Change +1M</th>
+      <th>+2M</th>
+      <th>Change +2M</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C1</td>
+      <td>1.08395</td>
+      <td>1.08599</td>
+      <td>0.00205</td>
+      <td>1.10646</td>
+      <td>0.02251</td>
+    </tr>
+    <tr>
+      <td>C2</td>
+      <td>1.07138</td>
+      <td>1.10622</td>
+      <td>0.03484</td>
+      <td>1.21937</td>
+      <td>0.14799</td>
+    </tr>
+    <tr>
+      <td>C3</td>
+      <td>1.09112</td>
+      <td>1.11579</td>
+      <td>0.02467</td>
+      <td>1.21829</td>
+      <td>0.12717</td>
+    </tr>
+    <tr>
+      <td>C4</td>
+      <td>1.02890</td>
+      <td>1.02995</td>
+      <td>0.00105</td>
+      <td>1.03997</td>
+      <td>0.01107</td>
+    </tr>
+    <tr>
+      <td>C5</td>
+      <td>1.04724</td>
+      <td>1.04801</td>
+      <td>0.00076</td>
+      <td>1.06311</td>
+      <td>0.01587</td>
+    </tr>
+    <tr>
+      <td>C6</td>
+      <td>1.04499</td>
+      <td>1.04505</td>
+      <td>0.00006</td>
+      <td>1.05725</td>
+      <td>0.01226</td>
+    </tr>
+  </tbody>
+</table></div>
+<p>คอลัมน์ +1M ใช้ราคาปิดขณะซื้อขาย ส่วน +2M ใช้ข้อมูลเดือนที่ถือ ทั้งสองใช้ตรวจความคลาดเคลื่อนเท่านั้น</p><small>ที่มา · 60, 101</small><article><a href="tables/T05.csv">CSV</a></article></section>
+<section id="T06"><b>หน้า 10 &nbsp; / &nbsp; ตาราง 6</b><h2>ผลสุทธิของพอร์ตต่อเนื่องตลอด 144 เดือน</h2>
+<div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Portfolio</th>
+      <th>Net Sharpe</th>
+      <th>CAGR %</th>
+      <th>Vol %</th>
+      <th>Max DD %</th>
+      <th>TO/yr</th>
+      <th>Breaches</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C1</td>
+      <td>1.08395</td>
+      <td>14.09640</td>
+      <td>12.45429</td>
+      <td>-20.30060</td>
+      <td>0.42822</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>C2</td>
+      <td>1.07138</td>
+      <td>12.84446</td>
+      <td>11.45794</td>
+      <td>-19.61366</td>
+      <td>1.16034</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>C3</td>
+      <td>1.09112</td>
+      <td>12.93888</td>
+      <td>11.31051</td>
+      <td>-17.89831</td>
+      <td>1.03178</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>C4</td>
+      <td>1.02890</td>
+      <td>13.96584</td>
+      <td>13.08720</td>
+      <td>-21.84365</td>
+      <td>0.37043</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>C5</td>
+      <td>1.04724</td>
+      <td>13.81306</td>
+      <td>12.67924</td>
+      <td>-21.14098</td>
+      <td>0.40215</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>C6</td>
+      <td>1.04499</td>
+      <td>13.92844</td>
+      <td>12.82113</td>
+      <td>-21.29197</td>
+      <td>0.39471</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>EW</td>
+      <td>0.96009</td>
+      <td>13.69101</td>
+      <td>13.88381</td>
+      <td>-23.60489</td>
+      <td>0.34230</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>60/40</td>
+      <td>1.19796</td>
+      <td>10.53690</td>
+      <td>8.23672</td>
+      <td>-11.50710</td>
+      <td>0.27012</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>SPY</td>
+      <td>1.05058</td>
+      <td>15.03188</td>
+      <td>13.80654</td>
+      <td>-19.44770</td>
+      <td>0.08333</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table></div>
+<p>C3 นำในหกวิธีด้วย Sharpe 1.09112 สูงกว่า EW 0.96009 แต่ต่ำกว่า 60/40 ที่ 1.19796 พอร์ตอ้างอิงที่สามคือ SPY 100% TO/yr คือมูลค่าซื้อขายต่อปีเป็นเท่าของพอร์ต รวมการลงทุนครั้งแรก</p><small>ที่มา · 50, 58, 75</small><article><a href="tables/T06.csv">CSV</a></article></section>
+<section id="F04"><b>หน้า 11 &nbsp; / &nbsp; ภาพ 4</b><h2>ความผันผวนและสหสัมพันธ์ย้อนหลัง 12 เดือน</h2>
+<img src="figures/F04.svg" alt="ความผันผวนและสหสัมพันธ์ย้อนหลัง 12 เดือน">
+<p>กราฟบนแสดงความผันผวนสุทธิปรับเป็นรายปี กราฟล่างเฉลี่ยสหสัมพันธ์ 36 คู่ แถบสีแสดง ก.พ.–มี.ค. 2020 หน้าต่างที่ซ้อนกันมีข้อมูลร่วมกัน</p><small>ที่มา · 69</small><article><a href="tables/F04.csv">CSV</a><a href="figures/F04.pdf">PDF</a><a href="figures/F04.svg">SVG</a><a href="figures/F04.png">PNG</a></article></section>
+<section id="F05"><b>หน้า 12 &nbsp; / &nbsp; ภาพ 5</b><h2>ความไม่แน่นอนของผลต่างรายคู่</h2>
+<img src="figures/F05.svg" alt="ความไม่แน่นอนของผลต่างรายคู่">
+<p>สุ่มบล็อกแบบวงกลมร่วมกัน 10,000 ครั้ง บล็อกละ 6 เดือน เส้นแสดงช่วง 95% รายคู่ รูปข้าวหลามตัดใช้เมื่อ p หลังปรับ Holm ต่ำกว่า 0.05 จาก 10 การทดสอบ ค่า DSR ของ C3 จาก 12 แบบเท่ากับ 0.999129 ซึ่งไม่บอกว่า C3 ชนะ C2</p><small>ที่มา · 62, 71–72, 91</small><article><a href="tables/F05.csv">CSV</a><a href="figures/F05.pdf">PDF</a><a href="figures/F05.svg">SVG</a><a href="figures/F05.png">PNG</a></article></section>
+<section id="T07"><b>หน้า 13 &nbsp; / &nbsp; ตาราง 7</b><h2>ต้นทุนและจุดคุ้มทุน</h2>
+<div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Portfolio</th>
+      <th>SR 0</th>
+      <th>SR 10</th>
+      <th>SR 20</th>
+      <th>vs EW (bp)</th>
+      <th>vs 60/40 (bp)</th>
+      <th>vs SPY (bp)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C1</td>
+      <td>1.08755</td>
+      <td>1.08395</td>
+      <td>1.08035</td>
+      <td>นำถึง 500</td>
+      <td>แพ้ที่ 0</td>
+      <td>129.11</td>
+    </tr>
+    <tr>
+      <td>C2</td>
+      <td>1.08154</td>
+      <td>1.07138</td>
+      <td>1.06121</td>
+      <td>155.2</td>
+      <td>แพ้ที่ 0</td>
+      <td>32.18</td>
+    </tr>
+    <tr>
+      <td>C3</td>
+      <td>1.10031</td>
+      <td>1.09112</td>
+      <td>1.08192</td>
+      <td>205.57</td>
+      <td>แพ้ที่ 0</td>
+      <td>58.17</td>
+    </tr>
+    <tr>
+      <td>C4</td>
+      <td>1.03186</td>
+      <td>1.02890</td>
+      <td>1.02593</td>
+      <td>นำถึง 500</td>
+      <td>แพ้ที่ 0</td>
+      <td>แพ้ที่ 0</td>
+    </tr>
+    <tr>
+      <td>C5</td>
+      <td>1.05056</td>
+      <td>1.04724</td>
+      <td>1.04392</td>
+      <td>นำถึง 500</td>
+      <td>แพ้ที่ 0</td>
+      <td>แพ้ที่ 0</td>
+    </tr>
+    <tr>
+      <td>C6</td>
+      <td>1.04821</td>
+      <td>1.04499</td>
+      <td>1.04177</td>
+      <td>นำถึง 500</td>
+      <td>แพ้ที่ 0</td>
+      <td>แพ้ที่ 0</td>
+    </tr>
+    <tr>
+      <td>EW</td>
+      <td>0.96265</td>
+      <td>0.96009</td>
+      <td>0.95752</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>60/40</td>
+      <td>1.20152</td>
+      <td>1.19796</td>
+      <td>1.19439</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>SPY</td>
+      <td>1.05138</td>
+      <td>1.05058</td>
+      <td>1.04978</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  </tbody>
+</table></div>
+<p>ใช้ต้นทุนเดียวกันทั้งสองฝั่ง หน่วย bp ต่อมูลค่าซื้อขาย C3 ตามหลัง 60/40 ตั้งแต่ต้นทุนศูนย์ จุดตัด 22.8 bp เป็นการเทียบกับ C1 เท่านั้น เทียบ SPY 100% แยกต่างหาก</p><small>ที่มา · 64</small><article><a href="tables/T07.csv">CSV</a></article></section>
+<section id="F06"><b>หน้า 14 &nbsp; / &nbsp; ภาพ 6</b><h2>น้ำหนักสูงสุดรายกลุ่มภายใต้เพดาน 25%</h2>
+<img src="figures/F06.svg" alt="น้ำหนักสูงสุดรายกลุ่มภายใต้เพดาน 25%">
+<p>น้ำหนักเดิมของ C3 เกิน 25% ใน 141 จาก 144 เดือน หลังดูผลฝึกและก่อนเปิดข้อมูลทดสอบ เลือก C3 ที่จำกัดน้ำหนักรายกลุ่มที่ 25% เพื่อลดการกระจุกตัว</p><small>ที่มา · 86–93</small><article><a href="tables/F06.csv">CSV</a><a href="figures/F06.pdf">PDF</a><a href="figures/F06.svg">SVG</a><a href="figures/F06.png">PNG</a></article></section>
+<section id="T08"><b>หน้า 15 &nbsp; / &nbsp; ตาราง 8</b><h2>เกณฑ์เตือนและการหยุดลงทุน</h2>
+<div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Risk</th>
+      <th>Basis</th>
+      <th>Rule</th>
+      <th>Loss %</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>VaR95</td>
+      <td>EW 2010–14</td>
+      <td>&gt;</td>
+      <td>5.1168</td>
+      <td>เตือนเมื่อสิ้นเดือน</td>
+    </tr>
+    <tr>
+      <td>ES95</td>
+      <td>EW 2010–14</td>
+      <td>&gt;</td>
+      <td>7.0254</td>
+      <td>เตือนเมื่อสิ้นเดือน</td>
+    </tr>
+    <tr>
+      <td>Drawdown</td>
+      <td>ยอดสูงสุดสะสม</td>
+      <td>≥</td>
+      <td>20.0000</td>
+      <td>ขายสิ้นเดือนถัดไป ถือเงินสำรองเดือนที่สอง</td>
+    </tr>
+    <tr>
+      <td>Year loss</td>
+      <td>ปีปฏิทิน</td>
+      <td>&gt;</td>
+      <td>25.0000</td>
+      <td>บันทึกการผิดเกณฑ์เมื่อสิ้นปี</td>
+    </tr>
+  </tbody>
+</table></div>
+<p>ค่าเตือนมาจาก EW ปี 2010–2014 ช่วงติดตามปี 2015–2021 C3 มีเดือนเตือน 4 และ 3 เดือนตามลำดับซึ่งอาจซ้อนกัน ไม่มีสัญญาณขาย การใช้เงินสำรองยังรอยืนยัน</p><small>ที่มา · 75–84</small><article><a href="tables/T08.csv">CSV</a></article></section>
+<h2>ภาคผนวกและไฟล์ตรวจสอบ</h2>
+<a href="first-weights.md">First rebalance weights</a>
+<section><h2>น้ำหนักเป้าหมาย C3 ในช่วงฝึก</h2><img src="figures/F08_train.svg" alt="C3 sector weights during training"><a href="figures/F08_train.pdf">PDF</a> <a href="figures/F08_train.svg">SVG</a> <a href="figures/F08_train.png">PNG</a> <a href="tables/F08_train.csv">CSV</a></section>
+<a href="tables/A04_drift.csv">A04_drift</a> 
+<a href="tables/A05_dsr.csv">A05_dsr</a> 
+<a href="tables/A06_annual.csv">A06_annual</a> 
+<a href="tables/A06_gross.csv">A06_gross</a> 
+<a href="tables/A06_paired.csv">A06_paired</a> 
+<a href="tables/A06_periods.csv">A06_periods</a> 
+<a href="tables/A06_te.csv">A06_te</a> 
+<a href="tables/A07_fixed.csv">A07_fixed</a> 
+<a href="tables/A07_grid.csv">A07_grid</a> 
+<a href="tables/A08_monitor.csv">A08_monitor</a> 
+<a href="tables/A09_covid.csv">A09_covid</a> 
+<a href="tables/A14_intervals.csv">A14_intervals</a> 
+<a href="tables/A15_exit.csv">A15_exit</a> 
+<a href="tables/cap25.csv">cap25</a> 
+<a href="tables/cap_exit.csv">cap_exit</a> 
+<a href="tables/F08_train.csv">F08_train</a> 
+<a href="tables/issuer_checks.csv">issuer_checks</a> 
+<a href="tables/method_checks.csv">method_checks</a> 
+<a href="tables/risk.csv">risk</a> 
+<a href="tables/trial_log.csv">trial_log</a> 
+<a href="tables/window_errors.csv">window_errors</a> </body></html>

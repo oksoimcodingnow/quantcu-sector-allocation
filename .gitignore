@@ -1,0 +1,17 @@
+.venv/
+.venv-clean/
+.ipynb_checkpoints/
+__pycache__/
+.env
+.env.*
+~$*
+/paper/QuantCU-Thai-*-draft.*
+/paper/QuantCU-Thai-manuscript-compliant.docx
+/paper/QuantCU-Thai-manuscript-reviewed.*
+/paper/QuantCU-Thai-manuscript-verification.pdf
+data/
+build/
+*.tmp
+fresh/
+/private-evaluation/
+/paper/QuantCU-Thai-manuscript-SYNTHETIC*
